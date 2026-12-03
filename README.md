@@ -22,14 +22,22 @@
 
 ## Setup & Running Locally 💻
 
-1. **Clone the repository.**
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Chaitanyajagan/Market-Scout-Agent.git
+   cd Market-Scout-Agent
+   ```
 2. **Install dependencies:**
-   Ensure you have a recent version of Python installed, then run:
+   Ensure Python is installed. Create an isolated virtual environment:
+   ```bash
+   python -m venv .venv
+   ```
+   Activate it using `.venv\Scripts\activate` on Windows or `source .venv/bin/activate` on macOS/Linux, then run:
    ```bash
    pip install -r requirements.txt
    ```
 3. **Set API Keys:**
-   - Create a `.env` file in the root directory.
+   - Create a `.env` file in the root directory. Keep real API keys local; never commit them to GitHub.
    - Add your Gemini API key: `GEMINI_API_KEY=your_key_here`
    - Update `main.py` with your active `GROQ_API_KEY`. (It is currently hardcoded for demonstration purposes.)
 4. **Run the backend server:**
